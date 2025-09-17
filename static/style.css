@@ -1,0 +1,83 @@
+body {
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 480px;
+    width: 100%;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+    box-shadow: 0 20px 40px rgba(118, 75, 162, 0.5);
+    transform: translateY(-5px);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+    color: #5a2e8c;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #5a2e8c;
+}
+
+input[type='number'] {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0 20px 0;
+    box-sizing: border-box;
+    border-radius: 12px;
+    border: 2px solid #d1c4e9;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+input[type='number']:focus {
+    outline: none;
+    border-color: #764ba2;
+    box-shadow: 0 0 8px #764ba2;
+}
+
+.btn-primary {
+    width: 100%;
+    background: #764ba2;
+    border: none;
+    padding: 14px 20px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #5a2e8c;
+}
+
+.result {
+    margin-top: 25px;
+    background: #e0d7f4;
+    padding: 18px;
+    border-radius: 14px;
+    font-size: 22px;
+    font-weight: 800;
+    color: #4a2e8c;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(118, 75, 162, 0.3);
+}

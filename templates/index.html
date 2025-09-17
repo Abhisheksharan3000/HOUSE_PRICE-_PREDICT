@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>House Price Predictor</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='styles.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Predict Future House Price</h1>
+      <form method="POST">
+        <label>Average Rooms (RM):</label>
+        <input type="text" name="RM" required />
+
+        <label>% Lower Status Population (LSTAT):</label>
+        <input type="text" name="LSTAT" required />
+
+        <label>Pupil-Teacher Ratio (PTRATIO):</label>
+        <input type="text" name="PTRATIO" required />
+
+        <button type="submit">Predict</button>
+      </form>
+      {% if prediction %}
+      <div class="result">
+        <h2>Prediction:</h2>
+        <p>${{ prediction }}</p>
+      </div>
+      {% endif %}
+    </div>
+  </body>
+</html>
